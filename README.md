@@ -10,7 +10,7 @@
 | --- | --- | --- | --- |
 | 牛奶溯源系统 | Spring Boot、Vue 3、MySQL、FISCO BCOS；批次业务、公开查询、召回与事件摘要核验 | [查看项目](https://github.com/pass101/milk-trace-system) | [运行与测试范围](https://github.com/pass101/milk-trace-system/blob/main/docs/testing.md) |
 | 校园集微信小程序 | JavaScript、WXML、WXSS；校园资讯、图书、影音、本地日程与异常反馈 | [查看项目](https://github.com/pass101/campus-miniapp) | [测试记录](https://github.com/pass101/campus-miniapp/blob/main/docs/testing.md) |
-| Verdict AI 任务工作台 | Node.js；本地任务队列、Codex/API 接入、A/B 结果快照、GSB 依据与导出 | [查看项目](https://github.com/pass101/ai-task-workbench) | [验证与限制](https://github.com/pass101/ai-task-workbench/blob/main/docs/testing.md) |
+| Verdict AI 任务工作台 | Node.js；本地任务队列、Codex/DeepSeek/API 接入、A/B 结果快照、GSB 依据与导出 | [查看项目](https://github.com/pass101/ai-task-workbench) | [验证与限制](https://github.com/pass101/ai-task-workbench/blob/main/docs/testing.md) |
 
 ## 我希望展示的能力
 
@@ -35,7 +35,7 @@
 
 ### Verdict AI 任务工作台
 
-新制作的本地全栈项目，支持人工导入、真实模型接入、任务取消与评审导出。默认手动模式；模型调用需使用自己的本地配置。界面、配置与验证步骤见项目仓库。
+新制作的本地全栈项目，支持人工导入、真实模型接入、任务取消与评审导出。默认手动模式；支持 DeepSeek 专用配置，模型调用需使用自己的本地配置。界面、配置与验证步骤见项目仓库。
 
 ## 已有核验记录
 
@@ -45,7 +45,7 @@
 | --- | --- | --- |
 | 牛奶溯源系统 | 65 项默认后端测试通过 | 不等于本轮重测数据库、真实链、浏览器或生产环境 |
 | 校园小程序 | 81 项 Node 测试通过；JS/JSON 检查；WXML/WXSS 原生编译 | 不等于微信真机、真实账号、远端媒体完整验收 |
-| AI 任务工作台 | 19 项自动测试通过；最小真实 Codex 文本调用；浏览器导入与评审保存 | 不等于完整复杂任务、所有模型或严格随机盲评验证 |
+| AI 任务工作台 | 39 项自动测试通过；最小真实 Codex 文本调用；DeepSeek 契约测试与浏览器配置提示 | 不等于完整复杂任务、所有模型或严格随机盲评验证 |
 
 ## 开发与公开范围
 
